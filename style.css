@@ -1,389 +1,259 @@
-body {
-  background-color: #FAF7F2;
-  width: 1920px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.main {
-  background-image: url("public/assets/iteration-1/home-banner.png");
+.mainPage {
+  background-image: url("/public/assets/iteration-1/home-banner.png");
+  background-position: center; 
+  background-repeat: no-repeat; 
   background-size: cover;
-  background-position: center;
-  width: 120rem;
-  height: 67.5rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4rem;
+  width: 100%;
+  height: 1080px;
 }
 
-.main img {
+.mainPage img {
+  margin: auto;
   padding-top: 5rem;
 }
 
-.promo-top {
-  color: #FDC913;
-  text-align: center;
-  font-family: 'Pacifico';
-  font-size: 2rem;
-}
-
-.commercial-main {
-  display: flex;
-  flex-direction: column; 
-  align-items: center;
-  width: 60%;
-}
-
-.promo-main {
-  color: white;
-  font-size: 3rem;
-  font-family: 'Roboto Mono';
+.campaign {
   display: flex;
   flex-direction: column;
-  align-items: center;  
+  align-items: center;
+  padding: 3rem;
 }
 
-.btn {
+.mainPage a {
+  text-decoration: none;
+  color: black;
   background-color: #FDC913;
+  padding: 1rem 3rem;
+  border-radius: 5rem;
+}
+
+.selection a {
+  text-decoration: none;
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 1rem; 
+}
+
+.selection ul{
+  display: flex;
+  justify-content: space-around;
+  margin: 2rem auto;
+}
+
+.commercialLeft {
+  background-image: url("public/assets/iteration-2/cta/kart-1.png"); 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-size: cover;
+  width: 531px;
+  height: 449px;
   border-radius: 1rem;
-  width: 15%;
-  text-align: center; 
-  padding: 0.5rem 1rem;
-  margin-top: 1rem;
-  font-size: 1rem;
+  padding: 3rem;
 }
 
-.btn a {
-  text-decoration: none;
-  color: black;
-  font-family: 'Roboto Condensed';
-}
-
-ul.food-list {
-  display: flex;
-  justify-content: space-evenly;
-  padding: 1rem 0;
-  background-color: white;
-}
-
-ul.food-list a {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  text-decoration: none;
-  color: black;
-}
-
-.left {
-  background-image: url("/public/assets/iteration-2/cta/kart-1.png");
-  background-repeat: no-repeat;
-  background-position: cover;
+.commercialRightTop {
+  background-image: url("public/assets/iteration-2/cta/kart-2.png"); 
+  background-position: center; 
+  background-repeat: no-repeat; 
   background-size: cover;
-  width: 33.1875rem;
-  height: 28.0625rem;
-  border-radius: 0.75rem;
+  width: 530px;
+  height: 220px;
+  border-radius: 1rem;
+  padding: 3rem;
+}
+
+.commercialRightBottom {
+  background-image: url("public/assets/iteration-2/cta/kart-3.png"); 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-size: cover;
+  width: 530px;
+  height: 220px;
+  border-radius: 1rem;
+  padding: 3rem;  
+}
+
+.commercial {
+  display: flex;
+  justify-content: center;   
+  gap: 1rem;   
+  background-color: #FAF7F2; 
+  padding: 5rem;           
+}
+
+.commercialRight {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
-  
+  gap: .5rem;
 }
 
-.right-top {
-  background-image: url("/public/assets/iteration-2/cta/kart-2.png");
-  background-repeat: no-repeat;
-  background-position: cover;
-  background-size: cover;
-  width: 33.125rem;
-  height: 13.75rem;
-  border-radius: 0.75rem;
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-}
-
-.right-bottom {
-  background-image: url("public/b205d24a40ed8009ff8742ced4cebd1f21b6c436.png");
-  background-repeat: no-repeat;
-  background-position: cover;
-  background-size: cover;
-  width: 33.125rem;
-  height: 13.75rem;
-  border-radius: 0.75rem; 
-  display: flex;
-}
-
-.card {
-  display: flex;
-  align-content: center;
-  justify-content: space-evenly;
-  height: 28.0625rem;
-  width: 67rem;
-  margin-top: 2rem;
-  margin-bottom: 0;
-  margin-left: auto;
-  margin-right: auto;
-  gap: 0.6875rem;
-  padding-top: 2rem;
-}
-
-.frame-section {
-  padding-bottom: 3rem;
-}
-
-.btn-order a {
-  text-decoration: none;
-  color: #CE2829;
-  padding: 0.5rem 1rem;
-}
-
-.middle-section {
+.texts {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #FAF7F2; 
 }
 
-.pills-tab.container {
+.pills-tab ul{
   display: flex;
   justify-content: center;
-  gap: 5rem;
+  gap: 2rem;
+  padding: 1.5rem;
 }
 
-.pills-tab.container a {
+.pills-tab button {
+  display: flex;            
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  border: none;
+  background-color: white;
+  cursor: pointer;
+}
+
+.pills-tab {
+  background-color: #FAF7F2; 
+}
+
+.firstfood {
+  display: flex;
+  flex-direction: column;
+  width: 335px;
+  height: 430px;
+  gap: 2rem;
+  background-color: white;
+  border-radius: 1rem;
+  padding: .5rem;
+}
+
+.secondfood {
+  display: flex;
+  flex-direction: column;
+  width: 335px;
+  height: 430px;
+  gap: 2rem;
+  background-color: white;
+  border-radius: 1rem;
+  padding: .5rem;
+}
+
+.menu-food {
+  display: flex;
+  gap: 2rem;
+  background-color: #FAF7F2; 
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.thirdfood {
+  display: flex;
+  flex-direction: column;
+  width: 335px;
+  height: 430px;
+  gap: 2rem;
+  background-color: white;
+  border-radius: 1rem;
+  padding: .5rem;
+}
+
+.menu-food section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0 1rem;
+}
+
+.food-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.food-meta {
   display: flex;
   align-items: center;
-  background-color: white;
-  border-radius: 2rem;
-  padding: 0.5rem 1.5rem;
   gap: 1rem;
-  text-decoration: none;
-  color: black;
+  font-size: 1.2rem;
+  color: #5F5F5F
 }
 
-.food-tabs {
-  display: flex;
-  justify-content: center;
-  gap: 2rem;
-  padding-top: 3rem;
-}
-
-.terminalpizza-tab {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  background-color: white;
-  padding: 0.5rem 1rem;
-  border-radius: 1rem;
-}
-
-.terminalpizza-tab .price {
-  display: flex;
-  justify-content: space-around;
-}
-
-.absolutepizza-tab {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  background-color: white;
-  padding: 0.5rem 1rem;
-  border-radius: 1rem;
-}
-
-.absolutepizza-tab .price {
-  display: flex;
-  justify-content: space-around; 
-}
-
-.burger-tab {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  background-color: white;
-  padding: 0.5rem 1rem;
-  border-radius: 1rem;
-}
-
-.burger-tab .price {
-  display: flex;
-  justify-content: space-around;
-}
-
-footer {
-  background-color: #292929;
-  width: 120rem;
-  height: 35.1rem;
-  margin-top: 3rem;
-  color: white;
+.food-meta .price {
+  margin-left: auto;       
+  font-weight: bold;
 }
 
 .address {
   list-style-image: url("public/assets/iteration-2/footer/icons/icon-1.png");
+  color: white;
+  margin: 1rem auto;
 }
 
-.mail {
+.email {
   list-style-image: url("public/assets/iteration-2/footer/icons/icon-2.png");
+  color: white;
+  margin: 1rem auto;
 }
 
 .phone {
   list-style-image: url("public/assets/iteration-2/footer/icons/icon-3.png");
+  color: white;
+  margin: 1rem auto;
 }
 
-.maindiv {
-  height: 30rem;
+.footertopfirst {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  border-bottom: 1px solid #5F5F5F;
-  gap: 15rem;
+  flex-direction: column;
+  gap: .5rem;
 }
 
-.menu li {
+.footertopsecond ul li {
   list-style: none;
 }
 
-.insta-photos {
-  list-style-type: none;
+.footertopsecond {
+  color: white;
+}
+
+.footertop {
   display: flex;
-  flex-wrap: wrap;
+  padding: 3rem;
+  justify-content: space-evenly;
 }
 
-.insta-photos li {
-  width: 6.5rem;
-  height: 6.5rem;
+.footertopsecond ul {
+  margin: 0;
+  padding: 0;
 }
 
-.instagram {
-  width: 20%;
+.footertopthird ul li {
+  list-style: none;
+}
+
+.footertopthird ul {
+  display: flex;
+  padding: 0;
+  display: grid;                        
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 1rem; 
+}
+
+.footertopthird {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  gap: 2rem;
 }
 
-.hotmenu {
+.footertopsecond{
   display: flex;
   flex-direction: column;
-  align-items: center;
+  gap: 1.5rem;
 }
 
-.footer-bottom {
+.footerbottom {
   display: flex;
   justify-content: space-around;
-  padding-top: 1.5rem;
+  border-top: 1px solid #FFFFFF26;
+  padding: 1.5rem;  
 }
-
-
-@media (max-width: 540px) {
-  body,
-  html {
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow-x: hidden !important;
-  }
-
-  ul.food-list {
-    display: flex;
-    flex-wrap: wrap;    
-    padding-top: 2rem;
-    padding-bottom: 2rem;
-    justify-content: space-around;
-    gap: 2rem;
-  }
-
-  ul.food-list a {
-    width: 30%;           
-    display: flex; 
-    align-content: center;      
-    gap: 1rem;         
-  }
-
-  .card {
-    display: flex;
-    flex-direction: column;
-    height: auto;
-    width: 100vw;
-    justify-content: space-evenly;
-    margin-left: 0.3rem;
-    gap: 1rem;
-  }
-
-  .middle-section {
-    text-align: center;
-  }
-
-  .pills-tab.container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-content: center;
-    margin-left: 3rem;
-    width: 85%;
-    gap: 3rem;
-  }
-
-  .food-tabs {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-content: center;
-    margin: auto;
-  }
-
-  footer {
-    height: 80.6875rem;
-  }
-
-  .maindiv {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: space-around;
-    gap: 8em;
-    border: none;
-  }
-
-  .tekfood {
-    margin-top: 5rem;
-    margin-left: 2rem;
-  }
-
-  .hotmenu ul{
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .hotmenu p {
-    margin-bottom: 1rem;
-  }
-  
-  .instagram {
-    display: flex;
-    gap: 1rem;  
-  }
-
-  .footer-bottom {
-    display: flex;
-    justify-content: start;
-    align-items: flex-start;
-    margin-top: 47rem;
-    gap: 20rem;
-    border-top: #5F5F5F 1px solid;
-  }
-
-  .main {
-    width: 100vw;
-  }
-
-  .btn {
-    width: auto;
-    padding: 0.3rem 1.5rem;
-  }
-
-
-}
-
-
-  
-
